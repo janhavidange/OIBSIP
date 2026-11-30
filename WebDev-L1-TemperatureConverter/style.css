@@ -1,0 +1,118 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #dff3ff, #e9e2ff, #f5eaff);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h1 {
+    color: #536a9f;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #7b82a8;
+    margin-bottom: 25px;
+}
+
+.converter-box {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 35px 30px;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(100, 120, 180, 0.15);
+    text-align: left;
+}
+
+label {
+    display: block;
+    color: #596b96;
+    font-weight: 600;
+    margin-bottom: 8px;
+    margin-top: 18px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d6ddf3;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #536184;
+    background: #f9fbff;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #9c9fe8;
+    box-shadow: 0 0 0 3px rgba(156, 159, 232, 0.15);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #91baf5, #b39bea);
+    color: white;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(145, 155, 225, 0.3);
+}
+
+.result {
+    margin-top: 22px;
+    padding: 18px;
+    min-height: 65px;
+    border-radius: 12px;
+    background: #f0f4ff;
+    color: #596b96;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+footer {
+    margin-top: 25px;
+    color: #8189ad;
+    font-size: 13px;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 23px;
+    }
+
+    .converter-box {
+        padding: 25px 20px;
+    }
+}
